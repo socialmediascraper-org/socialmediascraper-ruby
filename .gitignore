@@ -1,0 +1,14 @@
+node_modules/
+dist/*.whl
+dist/*.tar.gz
+dist/*.nupkg
+*.gem
+*.tgz
+__pycache__/
+*.pyc
+.pytest_cache/
+bin/
+obj/
+.dart_tool/
+pubspec.lock
+_build/
